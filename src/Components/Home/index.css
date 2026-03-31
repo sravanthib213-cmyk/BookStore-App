@@ -1,0 +1,15 @@
+
+.home-container{
+    display: flex;
+    justify-content: center;
+    height: 100%;
+    padding: 10px;
+    align-items: center;
+}
+
+.home-text-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+}
