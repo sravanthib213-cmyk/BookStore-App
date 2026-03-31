@@ -2,7 +2,7 @@
 import './index.css'
 // import { useNavigate } from 'react-router'
 
-const Home = () =>{
+const Home = () => {
 //  const Navigate= useNavigate()
 
 //  const onClickNavigate = () =>{
@@ -17,7 +17,7 @@ const Home = () =>{
             <h1>lorem ipsum is used as place holder</h1>
             <p> sravanthi jjdchcbh jhfhbvh hbhbvhbvhf djhvdbvhb nbcbhdb srsjfje </p>
           
-            <button>Shop Now </button>
+            <button>ShopNow </button>
           </div>  
         </div>
         </>
